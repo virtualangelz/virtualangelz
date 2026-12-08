@@ -21,4 +21,5 @@ he/him ✦ 20
 Byi/Byf: I can do inactive sometimes due to personal stuff, please use tone tags when talking to me (it's not necessary but it is preffered), english isn't my first language so I might misspell some words or not understand what you are saying
 
 
+
 Dni: Basic DNI & Under 16
