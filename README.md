@@ -22,7 +22,7 @@ he/him ✦ 20
 <details>
 <summary>Byi & Dni! <3 !</summary>
 <br>
-Byi/Byf: I can do inactive sometimes due to personal stuff, please use tone tags when talking to me (it's not necessary but it is preffered), english isn't my first language so I might misspell some words or not understand what you are saying
+Byi/Byf: I can go inactive sometimes due to personal stuff, please use tone tags when talking to me (it's not necessary but it is preffered), english isn't my first language so I might misspell some words or not understand what you're saying
   
 Dni: Basic DNI & Under 16
 </details>
