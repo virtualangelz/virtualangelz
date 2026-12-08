@@ -1,4 +1,8 @@
 <div align="center">
+<table>
+<tr>
+<td>
+<div align="center">
 <a href="https://hits.sh/github.com/virtualangelz/"><img alt="Hits" src="https://hits.sh/github.com/virtualangelz.svg?label=Bunnies&color=722F37&labelColor=630330"/></a>
 <br>
 <img src="https://github.com/user-attachments/assets/7a7a6240-60c7-4de4-867f-71d6b1aaa1af" width="500" alt=Banner" />
@@ -29,3 +33,7 @@ Dni: Basic DNI & Under 16
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=bxwflttjtz0p3lorh331gig9p&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true">
   </a>
 </p>
+</td>
+</tr>
+</table>
+</div>
