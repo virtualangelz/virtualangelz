@@ -22,6 +22,8 @@ Byi/Byf: I can do inactive sometimes due to personal stuff, please use tone tags
   
 Dni: Basic DNI & Under 16
 </details>
+
+
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=bxwflttjtz0p3lorh331gig9p&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=bxwflttjtz0p3lorh331gig9p&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true">
