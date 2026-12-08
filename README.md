@@ -12,6 +12,8 @@
 <summary>About me! <3 !</summary>
 <br>
 Vincent / Hyugo
+  
 he/him
+
 20
 </details>
