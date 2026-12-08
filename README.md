@@ -5,3 +5,6 @@
 </div>
 <div align="center">
 <a href="https://www.instagram.com/_vampiressoul">Insta</a> <a href="https://www.tiktok.com/@_rottingangel">Tiktok</a> <a href="https://x.com/zanndeei">Twitter</a> <a href="https://regratorr.atabook.org/">Atabook</a>
+</div>
+<div align="center">
+―――――――――――――――
