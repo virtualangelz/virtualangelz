@@ -13,7 +13,5 @@
 <br>
 Vincent / Hyugo
   
-he/him
-
-20
+he/him ✦ 20
 </details>
