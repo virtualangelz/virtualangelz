@@ -19,4 +19,5 @@ he/him ✦ 20
 <summary>Byi & Dni! <3 !</summary>
 <br>
 Byi: I can be kinda awkward around people, English is not my first language so please do correct me if I spelled something wrong, Please use tonetags with me!
+
 Dni: Basic DNI & Under 16
