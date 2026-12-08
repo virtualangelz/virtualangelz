@@ -1,6 +1,5 @@
 <div align="center">
 
-  <!-- Visitor Counter Badge -->
   <img src="https://komarev.com" alt="Profile views" />
 
   <br><br>
