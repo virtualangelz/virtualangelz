@@ -1,10 +1,10 @@
 <div align="center">
 
-  <img src="https://komarev.com" alt="Profile views" />
+  <a href="https://hits.sh/github.com/pixstrs/"><img alt="Hits" src="https://hits.sh/github.com/pixstrs.svg?label=Bunnies&color=682E5B&labelColor=371C3B"/></a>
 
   <br><br>
 
-  <img src="https://i.pinimg.com/736x/31/3a/ec/313aec9b3a7a6680ba6619edcc01044a.jpg" width="450" alt="Banner" />
+  <img src="https://i.pinimg.com/originals/b5/dd/57/b5dd57d9c647d106faa9d2ca63c0567f.gif" width="450" alt="Banner" />
 
   <br><br>
 
