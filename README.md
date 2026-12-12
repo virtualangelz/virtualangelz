@@ -26,7 +26,7 @@ Non-sharing Pantalone yume!
 <br>
 Byi/Byf: I can go inactive sometimes due to personal stuff, please use tone tags when talking to me (it's not necessary but it is preffered), english isn't my first language so I might misspell some words or not understand what you're saying, I can be awkward around people when there's nothing to talk about, I'm a yumeshipper so if you are uncomfortable please do not interact (or let me know to not talk about it if you wanna be friends with me)
   
-Dni: Basic DNI, Pantalone yumes (unless close but don't talk to me about it please), people who are uncomfortable with yumeshippers & under 16
+Dni: Basic DNI, Pantalone yumes (unless close or sharing but don't talk to me about it please), people who are uncomfortable with yumeshippers & under 16
 </details>
 
 
