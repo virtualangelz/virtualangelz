@@ -18,13 +18,15 @@
 Vincent / Hyugo
   
 he/him ✦ 20
+
+Non-sharing Pantalone yume!
 </details>
 <details>
 <summary>Byi & Dni! <3 !</summary>
 <br>
 Byi/Byf: I can go inactive sometimes due to personal stuff, please use tone tags when talking to me (it's not necessary but it is preffered), english isn't my first language so I might misspell some words or not understand what you're saying, I can be awkward around people when there's nothing to talk about
   
-Dni: Basic DNI & Under 16
+Dni: Basic DNI, Pantalone yumes (and people who are uncomfortable with yumeshippers) & Under 16
 </details>
 
 
