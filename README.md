@@ -18,6 +18,7 @@
 Vincent / Hyugo
   
 he/him ✦ 20
+
 Non-sharing Pantalone yume!
 </details>
 <details>
